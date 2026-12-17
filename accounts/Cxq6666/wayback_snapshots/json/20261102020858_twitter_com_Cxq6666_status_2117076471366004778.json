@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2059212406451240960",
+    "conversation_id": "2117076471366004778",
+    "created_at": "2026-11-02T02:08:58.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T03:08:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117076471366004778"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2108187072851046400",
+          "start": 3,
+          "username": "Yuki1161_pain"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117076471366004778",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 34
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116578622299603068",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Yuki1161_pain: 开智前：哈哈，普瑞巴林od起来真好玩😋\n开智中：我OD，是因为我承受了太多不应承受的痛苦，所以我需要OD来麻痹、逃避，以及惩罚自己。有些时候我真的没有力气再清醒地面对那些事情了。我不是真的想死，我只是想暂时什么都感觉不到，不用思考，不用回忆…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2059212406451240960",
+        "conversation_id": "2117076471366004778",
+        "created_at": "2026-11-02T02:08:58.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T03:08:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117076471366004778"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2108187072851046400",
+              "start": 3,
+              "username": "Yuki1161_pain"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117076471366004778",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 34
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116578622299603068",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Yuki1161_pain: 开智前：哈哈，普瑞巴林od起来真好玩😋\n开智中：我OD，是因为我承受了太多不应承受的痛苦，所以我需要OD来麻痹、逃避，以及惩罚自己。有些时候我真的没有力气再清醒地面对那些事情了。我不是真的想死，我只是想暂时什么都感觉不到，不用思考，不用回忆…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2108187072851046400",
+        "conversation_id": "2116578622299603068",
+        "created_at": "2026-10-31T17:10:42.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T18:10:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116578622299603068"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116578622299603068",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 13,
+          "impression_count": 4664,
+          "like_count": 211,
+          "quote_count": 2,
+          "reply_count": 22,
+          "retweet_count": 34
+        },
+        "reply_settings": "everyone",
+        "text": "开智前：哈哈，普瑞巴林od起来真好玩😋\n开智中：我OD，是因为我承受了太多不应承受的痛苦，所以我需要OD来麻痹、逃避，以及惩罚自己。有些时候我真的没有力气再清醒地面对那些事情了。我不是真的想死，我只是想暂时什么都感觉不到，不用思考，不用回忆。\n开智后：哈哈，普瑞巴林od起来真好玩😋"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-26T09:58:33.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Zhejiang Sheng, China",
+              "geo": {
+                "coordinates": [
+                  120.0,
+                  29.0
+                ],
+                "type": "Point"
+              },
+              "region": "Zhejiang Sheng"
+            }
+          ]
+        },
+        "description": "07｜餐券妹｜od｜轻松熊重度依赖\ncn陈弦清 叫我小清就好了 欢迎互fo\n恋人及仆人：@wisp_v1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 44,
+                "username": "wisp_v1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/aryiiii16",
+                "end": 23,
+                "expanded_url": "https://ngl.link/aryiiii16",
+                "start": 0,
+                "url": "https://t.co/1R4XnbJN7q"
+              }
+            ]
+          }
+        },
+        "id": "2059212406451240960",
+        "is_identity_verified": false,
+        "location": "浙江 ",
+        "most_recent_tweet_id": "2117076471366004778",
+        "name": "小清分享戒o不好体验（禁评版）",
+        "pinned_tweet_id": "2089662572673069437",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059212406451240960/1782519359",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072964374105649152/USHjrqAl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 421,
+          "following_count": 0,
+          "like_count": 1185,
+          "listed_count": 0,
+          "media_count": 76,
+          "tweet_count": 1113
+        },
+        "url": "https://t.co/1R4XnbJN7q",
+        "username": "Cxq6666",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T13:26:19.000Z",
+        "description": "早已逝去之人 早已宽恕之罪\n反人類..../LGBTQ+全友好/混乱中立/欢迎探讨交流\n岐哥九世/無🐱📷💊🔪🩸/成分複雜致歉/\n和戀人小策策 @cecey33 共號中不定時出沒/⬇️⬇️⬇️↓↓↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 71,
+                "username": "cecey33"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuki3mepcpy",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuki3mepcpy",
+                "start": 0,
+                "url": "https://t.co/1A9C6pqRYc"
+              }
+            ]
+          }
+        },
+        "id": "2108187072851046400",
+        "is_identity_verified": false,
+        "location": "シャツノミヤ地区 北校C棟の屋上",
+        "most_recent_tweet_id": "2116840731973410839",
+        "name": "岐哥⁹#心宿二",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108187072851046400/1793435074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116443702289944577/U1NR_vFo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 367,
+          "following_count": 338,
+          "like_count": 344,
+          "listed_count": 0,
+          "media_count": 62,
+          "tweet_count": 551
+        },
+        "url": "https://t.co/1A9C6pqRYc",
+        "username": "Yuki1161_pain",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

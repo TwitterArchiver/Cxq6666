@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2059212406451240960",
+    "conversation_id": "2123407793252442309",
+    "created_at": "2026-11-19T13:27:23.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T14:27:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123407793252442309"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1099958845839818753",
+          "start": 3,
+          "username": "YFL_420"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123407793252442309",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 16
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123330943310233869",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @YFL_420: 疯狂星期三”地区投票结果出炉！\n经大家投票，本次选定地区：江浙沪\n福利将在江浙沪地区现场发放！\n\n参与方式（缺一不可）：\n✅ 关注本账号\n✅ 点赞本条\n✅ 转发本条\n✅ 评论留下「xx见」（你的城市）\n\n截止时间：本周日\n本次名额三位！\n中奖后会私信联…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 690,
+        "media_key": "3_2123330926084288513",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXeWOjXa8AE1Y8O.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2059212406451240960",
+        "conversation_id": "2123407793252442309",
+        "created_at": "2026-11-19T13:27:23.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T14:27:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123407793252442309"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1099958845839818753",
+              "start": 3,
+              "username": "YFL_420"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123407793252442309",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 16
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123330943310233869",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @YFL_420: 疯狂星期三”地区投票结果出炉！\n经大家投票，本次选定地区：江浙沪\n福利将在江浙沪地区现场发放！\n\n参与方式（缺一不可）：\n✅ 关注本账号\n✅ 点赞本条\n✅ 转发本条\n✅ 评论留下「xx见」（你的城市）\n\n截止时间：本周日\n本次名额三位！\n中奖后会私信联…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123330926084288513"
+          ]
+        },
+        "author_id": "1099958845839818753",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123330943310233869",
+        "created_at": "2026-11-19T08:22:01.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T09:22:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123330943310233869"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IydcYDGl7y",
+              "end": 162,
+              "expanded_url": "https://x.com/YFL_420/status/2123330943310233869/photo/1",
+              "media_key": "3_2123330926084288513",
+              "start": 139,
+              "url": "https://t.co/IydcYDGl7y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123330943310233869",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123330926084288513"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "疯狂星期三”地区投票结果出炉！\n经大家投票，本次选定地区：江浙沪\n福利将在江浙沪地区现场发放！\n\n参与方式（缺一不可）：\n✅ 关注本账号\n✅ 点赞本条\n✅ 转发本条\n✅ 评论留下「xx见」（你的城市）\n\n截止时间：本周日\n本次名额三位！\n中奖后会私信联系。\n禁止多号参与！！！\n纯互动抽奖，公平公开，不涉及任何交易。\n准备好了就冲！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 617,
+          "like_count": 20,
+          "quote_count": 1,
+          "reply_count": 16,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "疯狂星期三”地区投票结果出炉！\n经大家投票，本次选定地区：江浙沪\n福利将在江浙沪地区现场发放！\n\n参与方式（缺一不可）：\n✅ 关注本账号\n✅ 点赞本条\n✅ 转发本条\n✅ 评论留下「xx见」（你的城市）\n\n截止时间：本周日\n本次名额三位！\n中奖后会私信联系。\n禁止多号参与！！！ https://t.co/IydcYDGl7y"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-26T09:58:33.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Zhejiang Sheng, China",
+              "geo": {
+                "coordinates": [
+                  120.0,
+                  29.0
+                ],
+                "type": "Point"
+              },
+              "region": "Zhejiang Sheng"
+            }
+          ]
+        },
+        "description": "07｜餐券妹｜od｜轻松熊重度依赖\ncn陈弦清 叫我小清就好了 欢迎互fo\n恋人及仆人：@wisp_v1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 44,
+                "username": "wisp_v1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/aryiiii16",
+                "end": 23,
+                "expanded_url": "https://ngl.link/aryiiii16",
+                "start": 0,
+                "url": "https://t.co/1R4XnbJN7q"
+              }
+            ]
+          }
+        },
+        "id": "2059212406451240960",
+        "is_identity_verified": false,
+        "location": "浙江 ",
+        "most_recent_tweet_id": "2123407793252442309",
+        "name": "小清分享戒o不好体验（禁评版）",
+        "pinned_tweet_id": "2089662572673069437",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059212406451240960/1782519359",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072964374105649152/USHjrqAl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 420,
+          "following_count": 177,
+          "like_count": 1183,
+          "listed_count": 0,
+          "media_count": 76,
+          "tweet_count": 1113
+        },
+        "url": "https://t.co/1R4XnbJN7q",
+        "username": "Cxq6666",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-02-25T09:06:39.000Z",
+        "description": "我回来啦！之前账号@fine_420 可以通过私密留言问题 看到会回复",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 9,
+                "username": "fine_420"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/YFL_420",
+                "end": 23,
+                "expanded_url": "https://t.me/YFL_420",
+                "start": 0,
+                "url": "https://t.co/4HtO2bcNNN"
+              }
+            ]
+          }
+        },
+        "id": "1099958845839818753",
+        "is_identity_verified": true,
+        "location": "420共和国",
+        "most_recent_tweet_id": "2123393587249569896",
+        "name": "伊芙琳 420 🍃🎫",
+        "pinned_tweet_id": "2123330943310233869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1099958845839818753/1790665929",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104831533978943488/1GuKH6GF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 671,
+          "following_count": 38,
+          "like_count": 267,
+          "listed_count": 2,
+          "media_count": 52,
+          "tweet_count": 415
+        },
+        "url": "https://t.co/4HtO2bcNNN",
+        "username": "YFL_420",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

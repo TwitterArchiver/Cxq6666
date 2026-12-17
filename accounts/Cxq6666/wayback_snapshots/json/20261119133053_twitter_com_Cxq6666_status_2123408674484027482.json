@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2059212406451240960",
+    "conversation_id": "2123408674484027482",
+    "created_at": "2026-11-19T13:30:53.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T14:30:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123408674484027482"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2122954694863818752",
+          "start": 3,
+          "username": "qiuqiu_maodie"
+        },
+        {
+          "end": 34,
+          "id": "1872182216710840320",
+          "start": 19,
+          "username": "zhuxufng154415"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123408674484027482",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123369013501984977",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @qiuqiu_maodie: @zhuxufng154415 我说我是黄果短剧首席开发官，咋给我拒绝了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2059212406451240960",
+        "conversation_id": "2123408674484027482",
+        "created_at": "2026-11-19T13:30:53.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T14:30:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123408674484027482"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2122954694863818752",
+              "start": 3,
+              "username": "qiuqiu_maodie"
+            },
+            {
+              "end": 34,
+              "id": "1872182216710840320",
+              "start": 19,
+              "username": "zhuxufng154415"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123408674484027482",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123369013501984977",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @qiuqiu_maodie: @zhuxufng154415 我说我是黄果短剧首席开发官，咋给我拒绝了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2122954694863818752",
+        "conversation_id": "2123316021457195174",
+        "created_at": "2026-11-19T10:53:17.000Z",
+        "display_text_range": [
+          16,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T11:53:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123369013501984977"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1872182216710840320",
+              "start": 0,
+              "username": "zhuxufng154415"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123369013501984977",
+        "in_reply_to_user_id": "1872182216710840320",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4046,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123316021457195174",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zhuxufng154415 我说我是黄果短剧首席开发官，咋给我拒绝了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-26T09:58:33.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Zhejiang Sheng, China",
+              "geo": {
+                "coordinates": [
+                  120.0,
+                  29.0
+                ],
+                "type": "Point"
+              },
+              "region": "Zhejiang Sheng"
+            }
+          ]
+        },
+        "description": "07｜餐券妹｜od｜轻松熊重度依赖\ncn陈弦清 叫我小清就好了 欢迎互fo\n恋人及仆人：@wisp_v1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 44,
+                "username": "wisp_v1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/aryiiii16",
+                "end": 23,
+                "expanded_url": "https://ngl.link/aryiiii16",
+                "start": 0,
+                "url": "https://t.co/1R4XnbJN7q"
+              }
+            ]
+          }
+        },
+        "id": "2059212406451240960",
+        "is_identity_verified": false,
+        "location": "浙江 ",
+        "most_recent_tweet_id": "2123408674484027482",
+        "name": "小清分享戒o不好体验（禁评版）",
+        "pinned_tweet_id": "2089662572673069437",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059212406451240960/1782519359",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072964374105649152/USHjrqAl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 420,
+          "following_count": 177,
+          "like_count": 1183,
+          "listed_count": 0,
+          "media_count": 76,
+          "tweet_count": 1114
+        },
+        "url": "https://t.co/1R4XnbJN7q",
+        "username": "Cxq6666",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-18T07:28:03.000Z",
+        "description": "如果你喜欢我\n那我也喜欢你\n如果你不喜欢我\n那你真没品",
+        "id": "2122954694863818752",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123388869324468579",
+        "name": "秋秋",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123102028922757120/UCacNMT8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 19,
+          "like_count": 2,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 3
+        },
+        "url": "",
+        "username": "qiuqiu_maodie",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-26T07:26:49.000Z",
+        "description": "20w粉丝公众号运营者，记录搞钱全过程 \n分享AI热点、实用工具、副业思路",
+        "id": "1872182216710840320",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123407292926443546",
+        "name": "BanXian",
+        "pinned_tweet_id": "2123040170132013071",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121563878358138880/XIObZtmJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2559,
+          "following_count": 102,
+          "like_count": 39,
+          "listed_count": 13,
+          "media_count": 41,
+          "tweet_count": 870
+        },
+        "url": "",
+        "username": "zhuxufng154415",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

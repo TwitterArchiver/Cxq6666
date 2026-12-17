@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2059212406451240960",
+    "conversation_id": "2109811763349000703",
+    "created_at": "2026-10-13T01:01:37.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T02:01:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109811763349000703"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2064629555688833024",
+          "start": 3,
+          "username": "ivioltmp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109811763349000703",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 38
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109014714621821048",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ivioltmp: 这条抽奖 \n一等奖一个人抽10t300mgpr\n二等奖抽两板玉米片\n三等奖抽10个雌二醇贴\n转发评论抽奖"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2059212406451240960",
+        "conversation_id": "2109811763349000703",
+        "created_at": "2026-10-13T01:01:37.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T02:01:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109811763349000703"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2064629555688833024",
+              "start": 3,
+              "username": "ivioltmp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109811763349000703",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 38
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109014714621821048",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ivioltmp: 这条抽奖 \n一等奖一个人抽10t300mgpr\n二等奖抽两板玉米片\n三等奖抽10个雌二醇贴\n转发评论抽奖"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2064629555688833024",
+        "conversation_id": "2109014714621821048",
+        "created_at": "2026-10-10T20:14:26.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T21:14:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109014714621821048"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109014714621821048",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1334,
+          "like_count": 48,
+          "quote_count": 1,
+          "reply_count": 38,
+          "retweet_count": 38
+        },
+        "reply_settings": "everyone",
+        "text": "这条抽奖 \n一等奖一个人抽10t300mgpr\n二等奖抽两板玉米片\n三等奖抽10个雌二醇贴\n转发评论抽奖"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-26T09:58:33.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Zhejiang Sheng, China",
+              "geo": {
+                "coordinates": [
+                  120.0,
+                  29.0
+                ],
+                "type": "Point"
+              },
+              "region": "Zhejiang Sheng"
+            }
+          ]
+        },
+        "description": "07｜餐券妹｜od｜轻松熊重度依赖\ncn陈弦清 叫我小清就好了 欢迎互fo\n恋人及仆人：@wisp_v1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 44,
+                "username": "wisp_v1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/aryiiii16",
+                "end": 23,
+                "expanded_url": "https://ngl.link/aryiiii16",
+                "start": 0,
+                "url": "https://t.co/1R4XnbJN7q"
+              }
+            ]
+          }
+        },
+        "id": "2059212406451240960",
+        "is_identity_verified": false,
+        "location": "浙江 ",
+        "most_recent_tweet_id": "2109811763349000703",
+        "name": "小清分享戒o不好体验",
+        "pinned_tweet_id": "2089662572673069437",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059212406451240960/1782519359",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072964374105649152/USHjrqAl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 416,
+          "following_count": 191,
+          "like_count": 1193,
+          "listed_count": 0,
+          "media_count": 82,
+          "tweet_count": 1112
+        },
+        "url": "https://t.co/1R4XnbJN7q",
+        "username": "Cxq6666",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-10T08:45:21.000Z",
+        "description": "mtx 病人\n和我交友，和我互fo\n出售一些不明物质中\n扭曲的地下室人，但还在伸出手\n先别说话，再别康桥",
+        "id": "2064629555688833024",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109753937394090049",
+        "name": "cérine🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2109052724226781432",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2064629555688833024/1784377405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108923014373060608/baCTG74D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 163,
+          "following_count": 66,
+          "like_count": 394,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 145
+        },
+        "url": "",
+        "username": "ivioltmp",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

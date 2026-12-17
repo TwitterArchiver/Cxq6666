@@ -1,0 +1,328 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2059212406451240960",
+    "conversation_id": "2131280918098960635",
+    "created_at": "2026-12-11T09:35:37.000Z",
+    "display_text_range": [
+      14,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T10:35:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131321997896626330"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2034502237662363648",
+          "start": 0,
+          "username": "8964Halfpage"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131321997896626330",
+    "in_reply_to_user_id": "2034502237662363648",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131280918098960635",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@8964Halfpage 这真的假的..."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2059212406451240960",
+        "conversation_id": "2131280918098960635",
+        "created_at": "2026-12-11T09:35:37.000Z",
+        "display_text_range": [
+          14,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T10:35:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131321997896626330"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2034502237662363648",
+              "start": 0,
+              "username": "8964Halfpage"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131321997896626330",
+        "in_reply_to_user_id": "2034502237662363648",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131280918098960635",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@8964Halfpage 这真的假的..."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2034502237662363648",
+        "card_uri": "https://t.co/DYhBbiDVN5",
+        "conversation_id": "2131280918098960635",
+        "created_at": "2026-12-11T06:52:22.000Z",
+        "display_text_range": [
+          0,
+          166
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T07:52:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131280918098960635"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 11,
+              "start": 8,
+              "tag": "广告"
+            },
+            {
+              "end": 166,
+              "start": 162,
+              "tag": "药娘云"
+            }
+          ],
+          "urls": [
+            {
+              "description": "药娘云机场的官方群聊，官方通知频道： https://t.me/YaoNiangYun",
+              "display_url": "t.me/MTFVPN",
+              "end": 104,
+              "expanded_url": "https://t.me/MTFVPN",
+              "images": [
+                {
+                  "height": 320,
+                  "url": "https://pbs.twimg.com/news_img/2130856971935105024/RUZUmGcl?format=jpg&name=orig",
+                  "width": 320
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2130856971935105024/RUZUmGcl?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 81,
+              "status": 200,
+              "title": "药娘云群聊",
+              "unwound_url": "https://t.me/MTFVPN",
+              "url": "https://t.co/DYhBbiDVN5"
+            },
+            {
+              "description": "药娘云的官方通知频道 我们的聊天群：t.me/MTFVPN 官方网站：药娘云.com",
+              "display_url": "t.me/YaoNiangYun",
+              "end": 130,
+              "expanded_url": "https://t.me/YaoNiangYun",
+              "images": [
+                {
+                  "height": 320,
+                  "url": "https://pbs.twimg.com/news_img/2129831487151435776/w-8i2IHb?format=jpg&name=orig",
+                  "width": 320
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2129831487151435776/w-8i2IHb?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 107,
+              "status": 200,
+              "title": "药娘云通知📢",
+              "unwound_url": "https://t.me/YaoNiangYun",
+              "url": "https://t.co/4zMy0wnk8N"
+            },
+            {
+              "description": "4,800+ 注册用户 · 100GB 月付 ¥1.99 起 · 流媒体解锁 · 全平台客户端 · 支付宝 / 微信 / USDT",
+              "display_url": "药娘云.com",
+              "end": 161,
+              "expanded_url": "https://xn--9kqv4zdq7a.com",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2128860868767285249/ACCzGveL?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2128860868767285249/ACCzGveL?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 138,
+              "status": 200,
+              "title": "药娘云™官网｜高性价比机场，100GB 月付 ¥1.99 起",
+              "unwound_url": "https://xn--9kqv4zdq7a.com",
+              "url": "https://t.co/dsolOfuRUO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131280918098960635",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 48,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "领个100g😋\n#广告 群里有人说：两块钱有家宽就不错了\n\n药娘云 · 高性价比机场：不到两块钱就有 100G，有新手教程，小白也能用。 ✨\n\n讲真，没毛病\n💬 https://t.co/DYhBbiDVN5\n📢 https://t.co/4zMy0wnk8N\n想试试的 👉 https://t.co/dsolOfuRUO #药娘云"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-26T09:58:33.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Zhejiang Sheng, China",
+              "geo": {
+                "coordinates": [
+                  120.0,
+                  29.0
+                ],
+                "type": "Point"
+              },
+              "region": "Zhejiang Sheng"
+            }
+          ]
+        },
+        "description": "07｜餐券妹｜od｜轻松熊重度依赖\ncn陈弦清 叫我小清就好了 欢迎互fo\n恋人及仆人：@wisp_v1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 44,
+                "username": "wisp_v1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/aryiiii16",
+                "end": 23,
+                "expanded_url": "https://ngl.link/aryiiii16",
+                "start": 0,
+                "url": "https://t.co/1R4XnbJN7q"
+              }
+            ]
+          }
+        },
+        "id": "2059212406451240960",
+        "is_identity_verified": false,
+        "location": "浙江 ",
+        "most_recent_tweet_id": "2131321997896626330",
+        "name": "小清分享戒o不好体验（禁评版）",
+        "pinned_tweet_id": "2089662572673069437",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059212406451240960/1782519359",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072964374105649152/USHjrqAl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 422,
+          "following_count": 177,
+          "like_count": 1177,
+          "listed_count": 0,
+          "media_count": 78,
+          "tweet_count": 1135
+        },
+        "url": "https://t.co/1R4XnbJN7q",
+        "username": "Cxq6666",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-19T05:28:33.000Z",
+        "description": "名字仅是为了防止无码搬运\n化学极乐主义\n“如果我是三岛由纪夫，你愿意做我的森田必胜吗？”\n对其实大家都可以有自己的观点，不用跟我争辩，我也不是非要誓死捍卫五分钟前刚产生的想法 ​​​...\nINFP ♂",
+        "id": "2034502237662363648",
+        "is_identity_verified": false,
+        "location": "江西省精神卫生中心",
+        "most_recent_tweet_id": "2131321387944219061",
+        "name": "8964Con🇹🇼vallaria🇨🇳鈴",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2034502237662363648/1796094597",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043578570673688576/2g7Y-HaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 200,
+          "following_count": 258,
+          "like_count": 2055,
+          "listed_count": 0,
+          "media_count": 31,
+          "tweet_count": 240
+        },
+        "url": "",
+        "username": "8964Halfpage",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

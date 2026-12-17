@@ -1,0 +1,322 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2059212406451240960",
+    "conversation_id": "2111807270963315132",
+    "created_at": "2026-10-18T13:11:03.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T14:11:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111807270963315132"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1155044887009660935",
+          "start": 3,
+          "username": "l1ngosu"
+        }
+      ],
+      "urls": [
+        {
+          "description": "欢迎来到 苹果醋分装社，这里是线下游戏的道具商店。 所有商品均为游戏内虚拟道具，不涉及实物发货。 使用果醋币余额购买道具 充值后余额即时到账 购买记录保存在当前账号 虚拟道具不支持退款 如有问题请联系主持人",
+          "display_url": "lingosu.online",
+          "end": 81,
+          "expanded_url": "https://lingosu.online",
+          "start": 58,
+          "status": 200,
+          "title": "苹果醋 | 分装社",
+          "unwound_url": "https://lingosu.online",
+          "url": "https://t.co/N5RqJQewZg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111807270963315132",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111761107341975898",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @l1ngosu: （开业抽奖）這！是一個化學極樂社團！\n我們歡迎大家加入蘋果醋分裝社\n歡迎小藥商免費入住喵\nhttps://t.co/N5RqJQewZg\n現在關注轉發+註冊，參與抽獎喵\n註冊邀請碼：LGS-A39A-A27A\n獎池：平壤檳榔pro 2t 3人\n10r…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 993,
+        "media_key": "3_2111761097829314560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU57h6aa8AAF-TJ.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2059212406451240960",
+        "conversation_id": "2111807270963315132",
+        "created_at": "2026-10-18T13:11:03.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T14:11:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111807270963315132"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1155044887009660935",
+              "start": 3,
+              "username": "l1ngosu"
+            }
+          ],
+          "urls": [
+            {
+              "description": "欢迎来到 苹果醋分装社，这里是线下游戏的道具商店。 所有商品均为游戏内虚拟道具，不涉及实物发货。 使用果醋币余额购买道具 充值后余额即时到账 购买记录保存在当前账号 虚拟道具不支持退款 如有问题请联系主持人",
+              "display_url": "lingosu.online",
+              "end": 81,
+              "expanded_url": "https://lingosu.online",
+              "start": 58,
+              "status": 200,
+              "title": "苹果醋 | 分装社",
+              "unwound_url": "https://lingosu.online",
+              "url": "https://t.co/N5RqJQewZg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111807270963315132",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111761107341975898",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @l1ngosu: （开业抽奖）這！是一個化學極樂社團！\n我們歡迎大家加入蘋果醋分裝社\n歡迎小藥商免費入住喵\nhttps://t.co/N5RqJQewZg\n現在關注轉發+註冊，參與抽獎喵\n註冊邀請碼：LGS-A39A-A27A\n獎池：平壤檳榔pro 2t 3人\n10r…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111761097829314560"
+          ]
+        },
+        "author_id": "1155044887009660935",
+        "conversation_id": "2111761107341975898",
+        "created_at": "2026-10-18T10:07:37.000Z",
+        "display_text_range": [
+          0,
+          158
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T11:07:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111761107341975898"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "欢迎来到 苹果醋分装社，这里是线下游戏的道具商店。 所有商品均为游戏内虚拟道具，不涉及实物发货。 使用果醋币余额购买道具 充值后余额即时到账 购买记录保存在当前账号 虚拟道具不支持退款 如有问题请联系主持人",
+              "display_url": "lingosu.online",
+              "end": 68,
+              "expanded_url": "https://lingosu.online",
+              "start": 45,
+              "status": 200,
+              "title": "苹果醋 | 分装社",
+              "unwound_url": "https://lingosu.online",
+              "url": "https://t.co/N5RqJQewZg"
+            },
+            {
+              "display_url": "pic.x.com/DRhWs0MzHv",
+              "end": 182,
+              "expanded_url": "https://x.com/l1ngosu/status/2111761107341975898/photo/1",
+              "media_key": "3_2111761097829314560",
+              "start": 159,
+              "url": "https://t.co/DRhWs0MzHv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111761107341975898",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111761097829314560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 79,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "（开业抽奖）這！是一個化學極樂社團！\n我們歡迎大家加入蘋果醋分裝社\n歡迎小藥商免費入住喵\nhttps://t.co/N5RqJQewZg\n現在關注轉發+註冊，參與抽獎喵\n註冊邀請碼：LGS-A39A-A27A\n獎池：平壤檳榔pro 2t 3人\n10r 1人\n 阿p毛絨掛件 1人\n 5r   5人\n轉發大於20人開獎 https://t.co/DRhWs0MzHv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-26T09:58:33.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Zhejiang Sheng, China",
+              "geo": {
+                "coordinates": [
+                  120.0,
+                  29.0
+                ],
+                "type": "Point"
+              },
+              "region": "Zhejiang Sheng"
+            }
+          ]
+        },
+        "description": "07｜餐券妹｜od｜轻松熊重度依赖\ncn陈弦清 叫我小清就好了 欢迎互fo\n恋人及仆人：@wisp_v1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 44,
+                "username": "wisp_v1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/aryiiii16",
+                "end": 23,
+                "expanded_url": "https://ngl.link/aryiiii16",
+                "start": 0,
+                "url": "https://t.co/1R4XnbJN7q"
+              }
+            ]
+          }
+        },
+        "id": "2059212406451240960",
+        "is_identity_verified": false,
+        "location": "浙江 ",
+        "most_recent_tweet_id": "2111807270963315132",
+        "name": "小清分享戒o不好体验（禁评版）",
+        "pinned_tweet_id": "2089662572673069437",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059212406451240960/1782519359",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072964374105649152/USHjrqAl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 413,
+          "following_count": 189,
+          "like_count": 1191,
+          "listed_count": 0,
+          "media_count": 82,
+          "tweet_count": 1118
+        },
+        "url": "https://t.co/1R4XnbJN7q",
+        "username": "Cxq6666",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-07-27T09:18:55.000Z",
+        "description": "蘋果醋分裝社帳號 \n 非個人帳\n✝️耶穌共產主義✝️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lingosu.online",
+                "end": 23,
+                "expanded_url": "http://lingosu.online",
+                "start": 0,
+                "url": "https://t.co/1uhlhM2Vuh"
+              }
+            ]
+          }
+        },
+        "id": "1155044887009660935",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2111761107341975898",
+        "name": "林檎酢",
+        "pinned_tweet_id": "2111742126887424132",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1155044887009660935/1791515995",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108389572581392384/F9TbXwxQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 34,
+          "like_count": 6,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 3
+        },
+        "url": "https://t.co/1uhlhM2Vuh",
+        "username": "l1ngosu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
